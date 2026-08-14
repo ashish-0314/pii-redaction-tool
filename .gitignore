@@ -1,0 +1,6 @@
+# Git ignore large binary files and local artifacts
+*.docx
+__pycache__/
+*.pyc
+*.pyo
+.env
